@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Regal AI Automated Risk Assessment — openRegal Blog</title>
+    <meta name="description" content="How Regal AI turns governance intake into risk tiering, control mapping, compliance tests, and draft runtime policy." />
+    <meta name="theme-color" content="#0F9FA8" />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container">
+        <div class="header-inner">
+          <a class="brand" href="../index.html" aria-label="openRegal home"><img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" /><span>openRegal</span></a>
+          <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+          <div class="nav-wrap" aria-label="Primary navigation">
+            <nav class="nav"><div data-product-nav-desktop></div><div data-blog-nav-desktop></div><a data-nav-link href="../about.html">About</a></nav>
+            <a class="btn primary" href="../contact.html#form">Request a demo</a>
+          </div>
+        </div>
+        <nav id="mobile-nav" class="mobile-nav" data-mobile-nav data-open="false" aria-label="Mobile navigation">
+          <div data-product-nav-mobile></div><div data-blog-nav-mobile></div><a data-nav-link href="../about.html">About</a>
+          <div style="padding:10px 10px 0;"><a class="btn primary" style="width:100%;" href="../contact.html#form">Request a demo</a></div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container section-narrow">
+        <p class="article-back"><a class="link" href="../blog.html">← Back to blog</a></p>
+        <article>
+          <header class="article-header">
+            <div class="article-meta"><time datetime="2025-12-20">Dec 20, 2025</time> · <span class="chip">Regal AI</span> · 7 min read</div>
+            <h1>Regal AI: automated risk assessment for governance teams</h1>
+          </header>
+          <div class="article-body">
+            <p>GRC teams cannot manually assess every AI experiment engineering ships. Regal AI is openRegal's assessment engine — it analyzes structured governance intake and produces a complete package for human review in minutes.</p>
+
+            <h2>Input: governance intake</h2>
+            <p>Engineering documents project context, environment, AI models, declared tools, intended use case, and explicit non-goals. Structured intake beats free-text tickets because machines and auditors can both parse it.</p>
+
+            <h2>Output: assessment package</h2>
+            <ul>
+              <li><strong>Risk tier</strong> — e.g. Medium for internal support copilots with customer PII in ticket bodies</li>
+              <li><strong>Assessment summary</strong> — use case, data exposure, integrations, and key risks</li>
+              <li><strong>Recommended controls</strong> — PII redaction, human-in-the-loop, prompt injection testing, audit logging, transparency measures</li>
+              <li><strong>Compliance tests</strong> — required and optional tests assigned on conditional approval</li>
+              <li><strong>Draft runtime policy</strong> — allowed and prohibited tools before agents go live</li>
+            </ul>
+
+            <h2>Example: Acme Support Copilot</h2>
+            <p>An internal tier-1 support agent using GPT-4o on Zendesk tickets. Customer PII may appear in ticket bodies. Regal AI might classify risk as Medium, recommend PII redaction and HITL for outbound actions, assign injection and allowlist tests, and draft a policy allowing zendesk_api and draft_reply while prohibiting hr_database and unsupervised send_email.</p>
+
+            <h2>Human in the loop</h2>
+            <p>Regal AI accelerates GRC — it does not replace accountability. Governance reviewers evaluate the package, approve with conditions, or request changes. Every assessment is logged; every approval is attributable.</p>
+
+            <h2>Pre-audit validation</h2>
+            <p>Before GRC audit authorization, Regal AI checks evidence completeness: are required tests submitted? Do results pass thresholds? Does policy version match the approved manifest? Incomplete evidence returns to engineering with specifics — not a vague "not ready."</p>
+
+            <h2>Why automation matters now</h2>
+            <p>EU AI Act timelines, agent proliferation, and board scrutiny converge on the same ask: show us governed AI at scale. Manual assessment does not scale. Regal AI makes Assess a first-class stage in Gate → Assess → Prove → Enforce — openRegal's superpower for teams that build and teams that govern.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+        <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="margin-bottom:10px;">
+              <img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" />
+              <span>openRegal</span>
+            </div>
+            <p class="small">AI governance from deploy to runtime.</p>
+            <p class="small" style="margin-top:10px;">© <span data-year></span> openRegal. All rights reserved.</p>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <ul>
+              <li><a href="../about.html">About</a></li>
+              <li><a href="../product.html">Product</a></li>
+              <li><a href="../blog.html">Blog</a></li>
+              <li><a href="../contact.html#form">Request a demo</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="../privacy.html">Privacy</a></li>
+              <li><a href="../terms.html">Terms</a></li>
+              <li><a href="../security.html">Trust</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../assets/site.js"></script>
+  </body>
+</html>

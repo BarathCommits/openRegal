@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NIST AI RMF in Practice — openRegal Blog</title>
+    <meta name="description" content="Practical guide to implementing NIST AI Risk Management Framework functions in enterprise AI governance workflows." />
+    <meta name="theme-color" content="#0F9FA8" />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container">
+        <div class="header-inner">
+          <a class="brand" href="../index.html" aria-label="openRegal home"><img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" /><span>openRegal</span></a>
+          <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+          <div class="nav-wrap" aria-label="Primary navigation">
+            <nav class="nav"><div data-product-nav-desktop></div><div data-blog-nav-desktop></div><a data-nav-link href="../about.html">About</a></nav>
+            <a class="btn primary" href="../contact.html#form">Request a demo</a>
+          </div>
+        </div>
+        <nav id="mobile-nav" class="mobile-nav" data-mobile-nav data-open="false" aria-label="Mobile navigation">
+          <div data-product-nav-mobile></div><div data-blog-nav-mobile></div><a data-nav-link href="../about.html">About</a>
+          <div style="padding:10px 10px 0;"><a class="btn primary" style="width:100%;" href="../contact.html#form">Request a demo</a></div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container section-narrow">
+        <p class="article-back"><a class="link" href="../blog.html">← Back to blog</a></p>
+        <article>
+          <header class="article-header">
+            <div class="article-meta"><time datetime="2026-02-12">Feb 12, 2026</time> · <span class="chip">Frameworks</span> · 7 min read</div>
+            <h1>NIST AI RMF in practice: from framework to deploy gates</h1>
+          </header>
+          <div class="article-body">
+            <p>NIST's AI Risk Management Framework (AI RMF 1.0) is voluntary — but it has become the lingua franca for U.S. federal procurement, sector guidance, and enterprise board questions. Its four core functions — <strong>Govern, Map, Measure, Manage</strong> — map cleanly to operational governance if you stop treating them as documentation exercises.</p>
+
+            <h2>Govern</h2>
+            <p>Establish roles, policies, and accountability. In practice: define who approves AI deploys, what evidence is required, and how violations escalate. A dual-portal model — engineering workspace plus GRC console — makes Govern tangible instead of a policy PDF no one opens.</p>
+
+            <h2>Map</h2>
+            <p>Contextualize risks for each AI use case: data flows, affected stakeholders, failure modes, and dependencies. Governance intake forms should capture intended purpose, tools, models, and explicit non-goals. Regal AI automates initial mapping from intake to risk tier and recommended controls.</p>
+
+            <h2>Measure</h2>
+            <p>Quantify and track risk with tests and metrics. Assign compliance tests after conditional approval: PII redaction validation, prompt injection suites, tool allowlist checks. Store results as auditable artifacts, not email attachments.</p>
+
+            <h2>Manage</h2>
+            <p>Prioritize and act on measured risk — including runtime response. Deploy gates block ungoverned releases; runtime enforcers deny undeclared tool calls; policy alerts notify GRC when agents step outside approved manifests.</p>
+
+            <h2>From framework to workflow</h2>
+            <p>The gap most organizations hit is between Map/Measure (assessment) and Manage (enforcement). openRegal closes that gap with a single workflow: intake triggers assessment, evidence unlocks authorization, authorization binds policy to deploy, policy enforces at runtime. NIST functions become stages engineers and auditors can point to — not overlapping committee meetings.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+        <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="margin-bottom:10px;">
+              <img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" />
+              <span>openRegal</span>
+            </div>
+            <p class="small">AI governance from deploy to runtime.</p>
+            <p class="small" style="margin-top:10px;">© <span data-year></span> openRegal. All rights reserved.</p>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <ul>
+              <li><a href="../about.html">About</a></li>
+              <li><a href="../product.html">Product</a></li>
+              <li><a href="../blog.html">Blog</a></li>
+              <li><a href="../contact.html#form">Request a demo</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="../privacy.html">Privacy</a></li>
+              <li><a href="../terms.html">Terms</a></li>
+              <li><a href="../security.html">Trust</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../assets/site.js"></script>
+  </body>
+</html>

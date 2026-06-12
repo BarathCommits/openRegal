@@ -1,0 +1,28 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="openRegal logo">
+  <defs>
+    <linearGradient id="rGrad" x1="44" y1="28" x2="220" y2="228" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24E4E7"/>
+      <stop offset="0.42" stop-color="#14B8BF"/>
+      <stop offset="1" stop-color="#087980"/>
+    </linearGradient>
+    <linearGradient id="rShine" x1="56" y1="40" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sharp geometric R -->
+  <path
+    fill="url(#rGrad)"
+    fill-rule="evenodd"
+    shape-rendering="geometricPrecision"
+    d="M56 40H176L208 112L176 168H104V216H56V40ZM104 72H160L176 112L160 152H104V72Z"
+  />
+
+  <!-- Subtle top-left highlight -->
+  <path
+    fill="url(#rShine)"
+    d="M56 40H104V152H56V40Z"
+    opacity="0.9"
+  />
+</svg>

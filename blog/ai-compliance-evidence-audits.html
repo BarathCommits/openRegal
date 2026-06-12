@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Compliance Evidence for Audits — openRegal Blog</title>
+    <meta name="description" content="What auditors and regulators expect for AI compliance evidence: tests, approvals, policy versions, and audit trails." />
+    <meta name="theme-color" content="#0F9FA8" />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container">
+        <div class="header-inner">
+          <a class="brand" href="../index.html" aria-label="openRegal home"><img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" /><span>openRegal</span></a>
+          <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+          <div class="nav-wrap" aria-label="Primary navigation">
+            <nav class="nav"><div data-product-nav-desktop></div><div data-blog-nav-desktop></div><a data-nav-link href="../about.html">About</a></nav>
+            <a class="btn primary" href="../contact.html#form">Request a demo</a>
+          </div>
+        </div>
+        <nav id="mobile-nav" class="mobile-nav" data-mobile-nav data-open="false" aria-label="Mobile navigation">
+          <div data-product-nav-mobile></div><div data-blog-nav-mobile></div><a data-nav-link href="../about.html">About</a>
+          <div style="padding:10px 10px 0;"><a class="btn primary" style="width:100%;" href="../contact.html#form">Request a demo</a></div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container section-narrow">
+        <p class="article-back"><a class="link" href="../blog.html">← Back to blog</a></p>
+        <article>
+          <header class="article-header">
+            <div class="article-meta"><time datetime="2026-02-05">Feb 5, 2026</time> · <span class="chip">Compliance</span> · 6 min read</div>
+            <h1>AI compliance evidence: what auditors actually look for</h1>
+          </header>
+          <div class="article-body">
+            <p>When GRC asks "can we prove this AI was governed?" they are not asking for a risk workshop deck. Auditors want artifacts that chain together: what was approved, what was tested, what shipped, and what happened in production.</p>
+
+            <h2>The evidence chain</h2>
+            <ol>
+              <li><strong>Governance intake</strong> — documented use case, tools, data scope, and non-goals</li>
+              <li><strong>Risk assessment</strong> — tier, controls, and assigned compliance tests</li>
+              <li><strong>Conditional approval</strong> — who approved, with what conditions, on what date</li>
+              <li><strong>Test results</strong> — PII redaction, prompt injection, allowlist validation, HITL workflows</li>
+              <li><strong>Audit authorization</strong> — GRC sign-off linking evidence to deploy permission</li>
+              <li><strong>Deploy record</strong> — environment, policy token, and policy version</li>
+              <li><strong>Runtime logs</strong> — allow/deny decisions and violations post-deploy</li>
+            </ol>
+            <p>Break any link and the audit fails — even if the AI works fine in practice.</p>
+
+            <h2>Common compliance tests</h2>
+            <ul>
+              <li><strong>PII redaction</strong> — verify sensitive patterns masked before model calls</li>
+              <li><strong>Prompt injection suite</strong> — adversarial prompts; zero critical bypasses</li>
+              <li><strong>Tool allowlist validation</strong> — agent cannot invoke undeclared tools</li>
+              <li><strong>Human-in-the-loop</strong> — outbound actions require reviewer approval</li>
+            </ul>
+            <p>Tests should be assigned automatically from risk assessment — not reinvented per project in email threads.</p>
+
+            <h2>Pre-audit validation</h2>
+            <p>Regal AI can check evidence completeness before GRC audit review: missing tests, stale results, or mismatched policy versions surface early. Auditors respect organizations that catch gaps before the audit — not during it.</p>
+
+            <h2>Make evidence a system state</h2>
+            <p>Store artifacts in the governance platform, not scattered across Drive folders. When evidence is a workflow state — submitted, validated, approved — audits become queries, not archaeology.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+        <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="margin-bottom:10px;">
+              <img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" />
+              <span>openRegal</span>
+            </div>
+            <p class="small">AI governance from deploy to runtime.</p>
+            <p class="small" style="margin-top:10px;">© <span data-year></span> openRegal. All rights reserved.</p>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <ul>
+              <li><a href="../about.html">About</a></li>
+              <li><a href="../product.html">Product</a></li>
+              <li><a href="../blog.html">Blog</a></li>
+              <li><a href="../contact.html#form">Request a demo</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="../privacy.html">Privacy</a></li>
+              <li><a href="../terms.html">Terms</a></li>
+              <li><a href="../security.html">Trust</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../assets/site.js"></script>
+  </body>
+</html>

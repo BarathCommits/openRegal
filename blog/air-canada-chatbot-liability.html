@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Air Canada Chatbot Liability — openRegal Blog</title>
+    <meta name="description" content="Lessons from the Air Canada chatbot case: enterprise liability when customer-facing AI gives wrong information." />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container">
+        <div class="header-inner">
+          <a class="brand" href="../index.html"><img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" /><span>openRegal</span></a>
+          <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+          <div class="nav-wrap"><nav class="nav"><div data-product-nav-desktop></div><div data-blog-nav-desktop></div><a data-nav-link href="../about.html">About</a></nav><a class="btn primary" href="../contact.html#form">Request a demo</a></div>
+        </div>
+        <nav id="mobile-nav" class="mobile-nav" data-mobile-nav data-open="false"><div data-product-nav-mobile></div><div data-blog-nav-mobile></div><a data-nav-link href="../about.html">About</a><div style="padding:10px 10px 0;"><a class="btn primary" style="width:100%;" href="../contact.html#form">Request a demo</a></div></nav>
+      </div>
+    </header>
+    <main id="main" class="section">
+      <div class="container section-narrow">
+        <p class="article-back"><a class="link" href="../blog.html">← Back to blog</a></p>
+        <article>
+          <header class="article-header">
+            <div class="article-meta"><time datetime="2026-03-20">Mar 20, 2026</time> · <span class="chip issue">Incident</span> · Canada · 6 min read</div>
+            <h1>When your chatbot makes a promise: the Air Canada liability lesson</h1>
+          </header>
+          <div class="article-body">
+            <p>In 2024, a Canadian civil tribunal ruled that Air Canada was liable after its customer-service chatbot incorrectly told a passenger he could receive a bereavement fare discount retroactively — contrary to the airline's actual policy. The airline argued the chatbot was a separate legal entity; the tribunal rejected that defense and ordered compensation.</p>
+
+            <h2>Why this matters globally</h2>
+            <p>The case made international headlines because it answered a question every enterprise deploying customer-facing AI faces: <strong>who owns what the bot says?</strong> Courts and regulators increasingly treat AI outputs as company communications — not excusable "model mistakes."</p>
+
+            <h2>Governance failures exposed</h2>
+            <ul>
+              <li>No verified alignment between chatbot answers and authoritative policy sources</li>
+              <li>No human-in-the-loop for consequential fare and refund commitments</li>
+              <li>No audit trail linking deployed model version to approved knowledge base</li>
+              <li>No deploy gate requiring GRC review before customer-facing release</li>
+            </ul>
+
+            <h2>Enterprise controls that would help</h2>
+            <p><strong>Governance intake</strong> should classify customer-facing agents as elevated risk. <strong>Regal AI assessment</strong> should flag financial-commitment scenarios and require HITL. <strong>Runtime policy</strong> can restrict agents from making binding offers outside approved templates. <strong>Logging</strong> preserves what was said to whom — essential when disputes arise.</p>
+
+            <h2>The broader trend</h2>
+            <p>Similar liability questions are emerging in the EU (consumer protection under the AI Act's transparency duties), the US (FTC actions on deceptive AI claims), and Australia (ACCC scrutiny of automated customer advice). The Air Canada case is a preview: enterprises are accountable for agent behavior — govern accordingly.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+        <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="margin-bottom:10px;">
+              <img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" />
+              <span>openRegal</span>
+            </div>
+            <p class="small">AI governance from deploy to runtime.</p>
+            <p class="small" style="margin-top:10px;">© <span data-year></span> openRegal. All rights reserved.</p>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <ul>
+              <li><a href="../about.html">About</a></li>
+              <li><a href="../product.html">Product</a></li>
+              <li><a href="../blog.html">Blog</a></li>
+              <li><a href="../contact.html#form">Request a demo</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="../privacy.html">Privacy</a></li>
+              <li><a href="../terms.html">Terms</a></li>
+              <li><a href="../security.html">Trust</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../assets/site.js"></script>
+  </body>
+</html>

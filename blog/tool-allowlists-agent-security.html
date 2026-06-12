@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tool Allowlists and Agent Security — openRegal Blog</title>
+    <meta name="description" content="Controlling agent tool access with allowlists, runtime denial, and detection of undeclared API invocations." />
+    <meta name="theme-color" content="#0F9FA8" />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container">
+        <div class="header-inner">
+          <a class="brand" href="../index.html" aria-label="openRegal home"><img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" /><span>openRegal</span></a>
+          <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+          <div class="nav-wrap" aria-label="Primary navigation">
+            <nav class="nav"><div data-product-nav-desktop></div><div data-blog-nav-desktop></div><a data-nav-link href="../about.html">About</a></nav>
+            <a class="btn primary" href="../contact.html#form">Request a demo</a>
+          </div>
+        </div>
+        <nav id="mobile-nav" class="mobile-nav" data-mobile-nav data-open="false" aria-label="Mobile navigation">
+          <div data-product-nav-mobile></div><div data-blog-nav-mobile></div><a data-nav-link href="../about.html">About</a>
+          <div style="padding:10px 10px 0;"><a class="btn primary" style="width:100%;" href="../contact.html#form">Request a demo</a></div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container section-narrow">
+        <p class="article-back"><a class="link" href="../blog.html">← Back to blog</a></p>
+        <article>
+          <header class="article-header">
+            <div class="article-meta"><time datetime="2026-01-08">Jan 8, 2026</time> · <span class="chip">Security</span> · 6 min read</div>
+            <h1>Tool allowlists and agent security in production</h1>
+          </header>
+          <div class="article-body">
+            <p>Agents are only as safe as the tools they can call. A support copilot approved for Zendesk and draft replies becomes a liability the moment it discovers <code class="inline-code">hr_database.query</code> or <code class="inline-code">payroll_api.update</code> in its tool registry.</p>
+
+            <h2>Declare before deploy</h2>
+            <p>Governance intake must list every tool an agent may invoke — explicitly. Regal AI drafts a runtime policy manifest: allowed tools (e.g. zendesk_api, draft_reply, tag_ticket) and prohibited categories (HR, payroll, unsupervised email). GRC reviews and approves that manifest before deploy authorization.</p>
+
+            <h2>Enforce at runtime</h2>
+            <p>Approval without enforcement is a paper shield. Runtime policy evaluators intercept tool calls before execution. Allowed calls proceed with logging; denied calls return an error to the agent and generate alerts for engineering and GRC. The denial is evidence — not just a bug report.</p>
+
+            <h2>Undeclared tool discovery</h2>
+            <p>Agent frameworks evolve; developers add tools. Continuous monitoring compares live invocations against the approved manifest. A first-time call to an undeclared tool triggers violation workflow — investigate whether intake was incomplete or the agent was misconfigured.</p>
+
+            <h2>Security and compliance alignment</h2>
+            <p>Tool allowlists map to least-privilege access control — a core security principle. They also support EU AI Act technical requirements for high-risk systems: logging, human oversight when agents exceed scope, and post-market monitoring of operational behavior.</p>
+
+            <h2>Testing allowlists</h2>
+            <p>Tool allowlist validation should be a required compliance test before audit: attempt to invoke undeclared tools in a staging environment; confirm denial and logging. openRegal assigns this test from Regal AI assessment output — so security validation is part of governance, not an afterthought pen test.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+        <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="margin-bottom:10px;">
+              <img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" />
+              <span>openRegal</span>
+            </div>
+            <p class="small">AI governance from deploy to runtime.</p>
+            <p class="small" style="margin-top:10px;">© <span data-year></span> openRegal. All rights reserved.</p>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <ul>
+              <li><a href="../about.html">About</a></li>
+              <li><a href="../product.html">Product</a></li>
+              <li><a href="../blog.html">Blog</a></li>
+              <li><a href="../contact.html#form">Request a demo</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="../privacy.html">Privacy</a></li>
+              <li><a href="../terms.html">Terms</a></li>
+              <li><a href="../security.html">Trust</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../assets/site.js"></script>
+  </body>
+</html>

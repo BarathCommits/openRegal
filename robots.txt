@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://openregal.com/sitemap.xml

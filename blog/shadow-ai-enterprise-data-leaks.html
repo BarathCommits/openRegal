@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shadow AI and Enterprise Data Leaks — openRegal Blog</title>
+    <meta name="description" content="Samsung and global enterprises: lessons from reported leaks when employees use unapproved AI chatbots." />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container">
+        <div class="header-inner">
+          <a class="brand" href="../index.html"><img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" /><span>openRegal</span></a>
+          <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+          <div class="nav-wrap"><nav class="nav"><div data-product-nav-desktop></div><div data-blog-nav-desktop></div><a data-nav-link href="../about.html">About</a></nav><a class="btn primary" href="../contact.html#form">Request a demo</a></div>
+        </div>
+        <nav id="mobile-nav" class="mobile-nav" data-mobile-nav data-open="false"><div data-product-nav-mobile></div><div data-blog-nav-mobile></div><a data-nav-link href="../about.html">About</a><div style="padding:10px 10px 0;"><a class="btn primary" style="width:100%;" href="../contact.html#form">Request a demo</a></div></nav>
+      </div>
+    </header>
+    <main id="main" class="section">
+      <div class="container section-narrow">
+        <p class="article-back"><a class="link" href="../blog.html">← Back to blog</a></p>
+        <article>
+          <header class="article-header">
+            <div class="article-meta"><time datetime="2026-03-12">Mar 12, 2026</time> · <span class="chip issue">Incident</span> · Global · 6 min read</div>
+            <h1>Shadow AI and the Samsung lesson: when employees paste secrets into chatbots</h1>
+          </header>
+          <div class="article-body">
+            <p>In 2023, Samsung reportedly suffered three separate incidents where employees pasted proprietary source code and internal meeting notes into ChatGPT — potentially exposing trade secrets to external model training pipelines. Samsung responded by restricting chatbot use on company devices. Similar reports emerged at Amazon, Apple, Goldman Sachs, and JPMorgan as firms rushed to limit or ban public generative AI tools.</p>
+
+            <h2>Shadow AI defined</h2>
+            <p><strong>Shadow AI</strong> is any AI tool used for work without IT or GRC approval — public chatbots, unvetted copilots, browser extensions, and personal API keys. Employees use them because they accelerate tasks; organizations discover them only after a leak or audit.</p>
+
+            <h2>Why bans alone fail</h2>
+            <p>Outright bans push usage underground. Employees still paste customer data, code, and strategy documents into tools that retain or train on inputs. Sustainable governance offers <strong>approved alternatives</strong> with deploy gates — not just prohibition.</p>
+
+            <h2>Reported impacts worldwide</h2>
+            <ul>
+              <li><strong>Trade secret exposure</strong> — source code and product roadmaps in third-party SaaS</li>
+              <li><strong>GDPR/PIPL violations</strong> — personal data sent to US-hosted models without lawful transfer</li>
+              <li><strong>Regulatory inquiries</strong> — financial and healthcare sectors face heightened scrutiny</li>
+              <li><strong>Reputational damage</strong> — public reporting erodes customer trust</li>
+            </ul>
+
+            <h2>Governance response</h2>
+            <p>Deploy gates block unapproved AI integrations in engineering pipelines. Approved internal agents run with data-boundary policy — no external training on enterprise inputs. Runtime monitoring detects agents calling unapproved endpoints. Intake documents which tools each project may use before any deploy.</p>
+            <p>The Samsung lesson is not "AI is dangerous." It is <strong>ungoverned AI is already everywhere</strong> — and enterprises need visibility before the headline.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+        <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="margin-bottom:10px;">
+              <img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" />
+              <span>openRegal</span>
+            </div>
+            <p class="small">AI governance from deploy to runtime.</p>
+            <p class="small" style="margin-top:10px;">© <span data-year></span> openRegal. All rights reserved.</p>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <ul>
+              <li><a href="../about.html">About</a></li>
+              <li><a href="../product.html">Product</a></li>
+              <li><a href="../blog.html">Blog</a></li>
+              <li><a href="../contact.html#form">Request a demo</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="../privacy.html">Privacy</a></li>
+              <li><a href="../terms.html">Terms</a></li>
+              <li><a href="../security.html">Trust</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../assets/site.js"></script>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Runtime Policy Enforcement — openRegal Blog</title>
+    <meta name="description" content="Why AI governance must extend to runtime allow/deny enforcement — not stop at approval." />
+    <meta name="theme-color" content="#0F9FA8" />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container">
+        <div class="header-inner">
+          <a class="brand" href="../index.html" aria-label="openRegal home"><img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" /><span>openRegal</span></a>
+          <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+          <div class="nav-wrap" aria-label="Primary navigation">
+            <nav class="nav"><div data-product-nav-desktop></div><div data-blog-nav-desktop></div><a data-nav-link href="../about.html">About</a></nav>
+            <a class="btn primary" href="../contact.html#form">Request a demo</a>
+          </div>
+        </div>
+        <nav id="mobile-nav" class="mobile-nav" data-mobile-nav data-open="false" aria-label="Mobile navigation">
+          <div data-product-nav-mobile></div><div data-blog-nav-mobile></div><a data-nav-link href="../about.html">About</a>
+          <div style="padding:10px 10px 0;"><a class="btn primary" style="width:100%;" href="../contact.html#form">Request a demo</a></div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container section-narrow">
+        <p class="article-back"><a class="link" href="../blog.html">← Back to blog</a></p>
+        <article>
+          <header class="article-header">
+            <div class="article-meta"><time datetime="2026-02-20">Feb 20, 2026</time> · <span class="chip">Runtime</span> · 6 min read</div>
+            <h1>Runtime policy enforcement: why approval isn't enough</h1>
+          </header>
+          <div class="article-body">
+            <p>Most AI governance programs end at sign-off. A use case is reviewed, risks are noted, and deployment proceeds. Weeks later, an agent invokes a tool that was never in scope — and no system blocks it.</p>
+
+            <h2>The approval gap</h2>
+            <p>Approval captures intent at a point in time. Agents operate continuously, models get updated, prompts drift, and new tools appear in agent frameworks. Without runtime enforcement, approved policy and live behavior diverge silently.</p>
+
+            <h2>What runtime enforcement looks like</h2>
+            <p>Every agent action passes through a policy evaluator. <strong>Allow</strong> — tool is in the approved manifest and within data scope. <strong>Deny</strong> — tool undeclared, data out of bounds, or policy version mismatch. Each decision is logged with timestamp, agent identity, policy version, and context for audit.</p>
+
+            <h2>EU AI Act and logging</h2>
+            <p>High-risk AI systems must enable automatic recording of events (logs) over the lifetime of the system. Runtime logs are not optional telemetry — they are evidence that oversight was operational, not theoretical. Regulators and internal auditors will ask: show me what the agent did, what policy applied, and who approved that policy.</p>
+
+            <h2>Violations as feedback</h2>
+            <p>Denied actions should alert GRC in real time — not surface in a quarterly review. Policy violations reveal gaps in intake, assessment, or testing. A denied <code class="inline-code">hr_database.query</code> call means either the agent was misconfigured or the approved manifest was incomplete. Both are governance failures worth fixing in process, not just in code.</p>
+
+            <h2>Closing the loop</h2>
+            <p>openRegal ties authorized deploys to policy tokens (e.g. policy v3). Runtime enforcer evaluates against that manifest. Engineering sees events in the runtime monitor; GRC sees alerts in the governance console. Governance extends from first deploy to every tool call — where risk actually materializes.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+        <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="margin-bottom:10px;">
+              <img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" />
+              <span>openRegal</span>
+            </div>
+            <p class="small">AI governance from deploy to runtime.</p>
+            <p class="small" style="margin-top:10px;">© <span data-year></span> openRegal. All rights reserved.</p>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <ul>
+              <li><a href="../about.html">About</a></li>
+              <li><a href="../product.html">Product</a></li>
+              <li><a href="../blog.html">Blog</a></li>
+              <li><a href="../contact.html#form">Request a demo</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="../privacy.html">Privacy</a></li>
+              <li><a href="../terms.html">Terms</a></li>
+              <li><a href="../security.html">Trust</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../assets/site.js"></script>
+  </body>
+</html>

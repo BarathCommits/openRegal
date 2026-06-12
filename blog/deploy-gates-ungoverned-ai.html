@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Deploy Gates and Ungoverned AI — openRegal Blog</title>
+    <meta name="description" content="How deploy gates prevent shadow AI and force governance intake before AI reaches staging or production." />
+    <meta name="theme-color" content="#0F9FA8" />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container">
+        <div class="header-inner">
+          <a class="brand" href="../index.html" aria-label="openRegal home"><img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" /><span>openRegal</span></a>
+          <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+          <div class="nav-wrap" aria-label="Primary navigation">
+            <nav class="nav"><div data-product-nav-desktop></div><div data-blog-nav-desktop></div><a data-nav-link href="../about.html">About</a></nav>
+            <a class="btn primary" href="../contact.html#form">Request a demo</a>
+          </div>
+        </div>
+        <nav id="mobile-nav" class="mobile-nav" data-mobile-nav data-open="false" aria-label="Mobile navigation">
+          <div data-product-nav-mobile></div><div data-blog-nav-mobile></div><a data-nav-link href="../about.html">About</a>
+          <div style="padding:10px 10px 0;"><a class="btn primary" style="width:100%;" href="../contact.html#form">Request a demo</a></div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container section-narrow">
+        <p class="article-back"><a class="link" href="../blog.html">← Back to blog</a></p>
+        <article>
+          <header class="article-header">
+            <div class="article-meta"><time datetime="2026-02-28">Feb 28, 2026</time> · <span class="chip">Deploy gates</span> · 5 min read</div>
+            <h1>Deploy gates: stopping ungoverned AI before production</h1>
+          </header>
+          <div class="article-body">
+            <p>Shadow AI is not always malicious — it's often a team shipping a copilot to staging because the governance process takes six weeks. Deploy gates flip the default: <strong>no AI deploy proceeds until governance intake is complete</strong>, and GRC is notified automatically.</p>
+
+            <h2>What a deploy gate does</h2>
+            <p>When engineering triggers a deploy to dev, test, or production, the gate checks governance status. If intake is missing, incomplete, or not yet approved, the deploy is blocked with a clear reason. The request routes to the AI Governance Console — no manual email chains.</p>
+
+            <h2>Why gates beat policy documents</h2>
+            <p>Policies without enforcement are suggestions. Gates embed policy in the delivery pipeline — the same place engineering already operates. Developers see governance as a step in deploy, not a separate bureaucracy discovered after an incident.</p>
+
+            <h2>What intake should capture</h2>
+            <ul>
+              <li>Project, environment, and owning team</li>
+              <li>AI models and tools the agent will use</li>
+              <li>Intended use case and explicit non-goals</li>
+              <li>Data types exposed (PII, regulated, proprietary)</li>
+            </ul>
+            <p>Structured intake feeds automated assessment — risk tier, controls, and draft runtime policy — instead of free-text tickets GRC must reinterpret every time.</p>
+
+            <h2>Beyond the first block</h2>
+            <p>A gate is only the first step in Gate → Assess → Prove → Enforce. After conditional approval, engineering submits compliance evidence; GRC audits and authorizes; deploy carries a policy token. The gate ensures nothing skips the line — ever.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+        <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="margin-bottom:10px;">
+              <img class="brand-mark" src="../public/logo-nav.png" alt="" aria-hidden="true" />
+              <span>openRegal</span>
+            </div>
+            <p class="small">AI governance from deploy to runtime.</p>
+            <p class="small" style="margin-top:10px;">© <span data-year></span> openRegal. All rights reserved.</p>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <ul>
+              <li><a href="../about.html">About</a></li>
+              <li><a href="../product.html">Product</a></li>
+              <li><a href="../blog.html">Blog</a></li>
+              <li><a href="../contact.html#form">Request a demo</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="../privacy.html">Privacy</a></li>
+              <li><a href="../terms.html">Terms</a></li>
+              <li><a href="../security.html">Trust</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="../assets/site.js"></script>
+  </body>
+</html>
