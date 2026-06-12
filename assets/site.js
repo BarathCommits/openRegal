@@ -1,8 +1,10 @@
 // ── Configuration (set before production launch) ──────────────────────────
 // Interactive demo (GitHub Pages): "https://your-org.github.io/openRegal_Demo/"
-const OPENREGAL_DEMO_URL = "";
-// Formspree or similar: "https://formspree.io/f/xxxxxxxx"
-const OPENREGAL_FORM_URL = "";
+const OPENREGAL_DEMO_URL = "https://youtu.be/bABYSNRC0d8";
+// Demo request form (Google Forms): "https://forms.gle/..."
+const OPENREGAL_FORM_URL = "https://forms.gle/paqSysrspV1AqubY6";
+const OPENREGAL_FORM_EMBED_SRC =
+  "https://docs.google.com/forms/d/e/1FAIpQLSdJSQuDftNNgUmV7IfOmX63P1rr8bArm4dYmhclluG-TQx9Vw/viewform?embedded=true";
 // Public site URL for share previews: "https://your-org.github.io/openRegal"
 const OPENREGAL_SITE_URL = "";
 
@@ -12,7 +14,47 @@ function siteBasePath() {
 }
 
 function contactFormHref() {
+  if (OPENREGAL_FORM_URL) return OPENREGAL_FORM_URL;
   return `${siteBasePath()}/contact.html#form`;
+}
+
+function applyFormLinks() {
+  const onContact = /contact\.html$/i.test((location.pathname || "").split("/").pop() || "");
+
+  document.querySelectorAll("[data-form-external]").forEach((el) => {
+    if (!OPENREGAL_FORM_URL) return;
+    el.setAttribute("href", OPENREGAL_FORM_URL);
+    el.setAttribute("target", "_blank");
+    el.setAttribute("rel", "noopener noreferrer");
+  });
+
+  document.querySelectorAll('a[href*="contact.html#form"]:not([data-form-external])').forEach((el) => {
+    if (onContact) {
+      el.setAttribute("href", "#form");
+      el.removeAttribute("target");
+      el.removeAttribute("rel");
+      return;
+    }
+    el.setAttribute("href", contactFormHref());
+    if (OPENREGAL_FORM_URL) {
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+    }
+  });
+}
+
+function setupFormEmbed() {
+  const mount = document.querySelector("[data-form-embed]");
+  if (!mount || !OPENREGAL_FORM_EMBED_SRC) return;
+
+  const iframe = document.createElement("iframe");
+  iframe.src = OPENREGAL_FORM_EMBED_SRC;
+  iframe.title = "Request a demo — openRegal";
+  iframe.loading = "lazy";
+  iframe.setAttribute("frameborder", "0");
+  iframe.setAttribute("marginheight", "0");
+  iframe.setAttribute("marginwidth", "0");
+  mount.appendChild(iframe);
 }
 
 function applyDemoLinks() {
@@ -482,7 +524,9 @@ function setCanonicalUrl() {
 function main() {
   renderProductNav();
   renderBlogNav();
+  applyFormLinks();
   applyDemoLinks();
+  setupFormEmbed();
   setCurrentNav();
   setupNavDropdowns();
   setupMobileNav();

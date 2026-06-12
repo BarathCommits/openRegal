@@ -1245,6 +1245,26 @@ input:focus,textarea:focus,select:focus{
   margin-bottom: 4px;
 }
 
+.form-embed{
+  width: 100%;
+  min-height: 980px;
+  border-radius: var(--radius2);
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.10);
+  background: rgba(255,255,255,.02);
+}
+.form-embed iframe{
+  display: block;
+  width: 100%;
+  min-height: 980px;
+  border: 0;
+  background: transparent;
+}
+@media (max-width: 720px){
+  .form-embed,
+  .form-embed iframe{ min-height: 1200px; }
+}
+
 .video-embed{
   position: relative;
   width: 100%;

@@ -104,67 +104,16 @@
               Tell us about your AI governance goals. We typically respond within one business day.
             </p>
 
-            <form data-contact-form style="margin-top:20px;">
-              <div class="form-honeypot" aria-hidden="true">
-                <label for="_gotcha">Leave blank</label>
-                <input id="_gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" />
-              </div>
-              <div class="form-grid">
-                <div>
-                  <label for="name">Full name *</label>
-                  <input id="name" name="name" autocomplete="name" required />
-                </div>
-                <div>
-                  <label for="email">Work email *</label>
-                  <input id="email" name="email" type="email" autocomplete="email" required />
-                </div>
-                <div>
-                  <label for="company">Company *</label>
-                  <input id="company" name="company" autocomplete="organization" required />
-                </div>
-                <div>
-                  <label for="role">Role</label>
-                  <input id="role" name="role" autocomplete="organization-title" placeholder="e.g. Head of GRC, Platform Lead" />
-                </div>
-                <div>
-                  <label for="team">Primary team</label>
-                  <select id="team" name="team">
-                    <option value="">Select a team</option>
-                    <option>Software Engineering</option>
-                    <option>Governance, Risk &amp; Compliance</option>
-                    <option>Security</option>
-                    <option>Platform / ML</option>
-                    <option>Executive / Strategy</option>
-                    <option>Other</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="interest">I'm interested in</label>
-                  <select id="interest" name="interest">
-                    <option>Product demo walkthrough</option>
-                    <option>Architecture overview</option>
-                    <option>Trust &amp; security pack</option>
-                    <option>Pilot / rollout planning</option>
-                    <option>Partnership</option>
-                    <option>Other</option>
-                  </select>
-                </div>
-                <div class="full">
-                  <label for="message">Anything else?</label>
-                  <textarea id="message" name="message" placeholder="Your AI stack, regulatory context, timeline, or questions."></textarea>
-                </div>
-              </div>
+            <div class="form-embed" data-form-embed style="margin-top:20px;"></div>
 
-              <div class="btn-row">
-                <button class="btn primary" type="submit">Send request</button>
-                <a class="btn ghost" href="./index.html#demo">Watch demo video</a>
-              </div>
+            <div class="btn-row" style="margin-top:16px;">
+              <a class="btn primary" data-form-external href="https://forms.gle/paqSysrspV1AqubY6">Open form in new tab</a>
+              <a class="btn ghost" href="./index.html#demo">Watch demo video</a>
+            </div>
 
-              <div class="toast" data-form-toast role="status" aria-live="polite"></div>
-              <p class="form-note">
-                By submitting, you agree we may contact you about openRegal. See our <a href="./privacy.html" class="link">Privacy policy</a>.
-              </p>
-            </form>
+            <p class="form-note" style="margin-top:16px;">
+              By submitting, you agree we may contact you about openRegal. See our <a href="./privacy.html" class="link">Privacy policy</a>.
+            </p>
           </div>
 
           <aside class="card pad-lg flat" id="email">
